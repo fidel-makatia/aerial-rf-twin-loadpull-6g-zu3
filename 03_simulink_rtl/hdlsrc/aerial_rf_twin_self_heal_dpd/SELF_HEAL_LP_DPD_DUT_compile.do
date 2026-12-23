@@ -1,0 +1,13 @@
+vlib work
+vlog  S10_Tree4.v
+vlog  S11_FinalOut.v
+vlog  S1_PreGain.v
+vlog  S2_CFREnv.v
+vlog  S3_CFRGain.v
+vlog  S4_CFRApply.v
+vlog  S5_IQComp.v
+vlog  S6_EnvAndDualWave.v
+vlog  S7_NLProducts.v
+vlog  S8_Basis24.v
+vlog  S9_FIR24Prods.v
+vlog  SELF_HEAL_LP_DPD_DUT.v

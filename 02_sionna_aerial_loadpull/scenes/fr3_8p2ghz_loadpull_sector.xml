@@ -1,0 +1,9 @@
+<scene version="2.1.0">
+  <bsdf type="diffuse" id="mat-itu_concrete"><rgb name="reflectance" value="0.45, 0.45, 0.47"/></bsdf>
+  <bsdf type="diffuse" id="mat-itu_brick"><rgb name="reflectance" value="0.52, 0.32, 0.26"/></bsdf>
+  <bsdf type="diffuse" id="mat-itu_glass"><rgb name="reflectance" value="0.25, 0.42, 0.58"/></bsdf>
+  <shape type="ply" id="mesh-ground"><string name="filename" value="ground.ply"/><ref id="mat-itu_concrete" name="bsdf"/></shape>
+  <shape type="ply" id="mesh-bldg_north"><string name="filename" value="bldg_north.ply"/><ref id="mat-itu_concrete" name="bsdf"/></shape>
+  <shape type="ply" id="mesh-bldg_south"><string name="filename" value="bldg_south.ply"/><ref id="mat-itu_brick" name="bsdf"/></shape>
+  <shape type="ply" id="mesh-bldg_east"><string name="filename" value="bldg_east.ply"/><ref id="mat-itu_glass" name="bsdf"/></shape>
+</scene>

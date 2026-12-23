@@ -1,0 +1,14 @@
+{
+  "simulink_model": "aerial_rf_twin_self_heal_dpd.slx",
+  "top_rtl_module": "SELF_HEAL_LP_DPD_DUT",
+  "generated_verilog_files": 12,
+  "pipeline_latency_cycles": 11,
+  "initiation_interval_clocks": 1,
+  "algorithmic_16x16_multipliers": 138,
+  "hardware_dividers": 0,
+  "total_samples_verified": 4096,
+  "total_int16_words_verified": 8192,
+  "bit_exact_mismatches_vs_python": 0,
+  "max_abs_lsb_diff": 0,
+  "simulink_output_crc32_hex": "0xC52B63CA"
+}

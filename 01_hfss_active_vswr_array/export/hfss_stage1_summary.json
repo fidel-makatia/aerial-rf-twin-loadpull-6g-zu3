@@ -1,0 +1,24 @@
+{
+  "solver": "Ansys HFSS 2025 R2 (3D FEM Driven Modal, 8 Physical Lumped Ports)",
+  "center_freq_ghz": 7.8125,
+  "sweep_ghz": [
+    7.7,
+    8.7
+  ],
+  "num_freq_points": 161,
+  "num_ports": 8,
+  "pitch_mm": 17.0,
+  "pitch_over_lambda0": 0.443,
+  "substrate": "Rogers RO4350B (1.524 mm / 60-mil, eps_r=3.66, tan_d=0.0037) + ASA Radome (1.50 mm)",
+  "passivity_max_singular_value": 0.793395,
+  "reciprocity_max_error": 0.0,
+  "center_s44_return_loss_db": -21.933,
+  "center_s45_1st_neighbor_coupling_db": -19.342,
+  "center_s35_2nd_neighbor_coupling_db": -21.667,
+  "center_s18_edge_to_edge_coupling_db": -30.407,
+  "boresight_0deg_max_active_vswr": 1.5101,
+  "scan_55deg_max_active_vswr": 1.5031,
+  "iced_radome_55deg_max_active_vswr": 2.9582,
+  "port3_fault_healthy_neighbor_max_vswr": 1.592,
+  "elapsed_sec": 0.17
+}

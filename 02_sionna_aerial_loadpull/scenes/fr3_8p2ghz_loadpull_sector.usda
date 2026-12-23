@@ -1,0 +1,16 @@
+#usda 1.0
+( defaultPrim = "FR3Sector" )
+def Xform "FR3Sector" {
+  def Cube "ground" { double3 xformOp:translate = (0.0, 0.0, -0.25)
+    float3 xformOp:scale = (110.0, 110.0, 0.25)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"] }
+  def Cube "bldg_north" { double3 xformOp:translate = (52.0, 42.0, 14.0)
+    float3 xformOp:scale = (13.0, 11.0, 14.0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"] }
+  def Cube "bldg_south" { double3 xformOp:translate = (58.0, -44.0, 12.0)
+    float3 xformOp:scale = (12.0, 10.0, 12.0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"] }
+  def Cube "bldg_east" { double3 xformOp:translate = (92.0, 4.0, 18.0)
+    float3 xformOp:scale = (11.0, 24.0, 18.0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"] }
+}

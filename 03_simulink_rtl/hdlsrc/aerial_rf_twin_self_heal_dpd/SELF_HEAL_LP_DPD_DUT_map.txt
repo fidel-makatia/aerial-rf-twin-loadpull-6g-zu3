@@ -1,0 +1,12 @@
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S10_Tree4 --> S10_Tree4
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S11_FinalOut --> S11_FinalOut
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S1_PreGain --> S1_PreGain
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S2_CFREnv --> S2_CFREnv
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S3_CFRGain --> S3_CFRGain
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S4_CFRApply --> S4_CFRApply
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S5_IQComp --> S5_IQComp
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S6_EnvAndDualWave --> S6_EnvAndDualWave
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S7_NLProducts --> S7_NLProducts
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S8_Basis24 --> S8_Basis24
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT/S9_FIR24Prods --> S9_FIR24Prods
+aerial_rf_twin_self_heal_dpd/SELF_HEAL_LP_DPD_DUT --> SELF_HEAL_LP_DPD_DUT
