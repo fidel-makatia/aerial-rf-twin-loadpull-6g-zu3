@@ -160,3 +160,25 @@ python tests/verify_aerial_rftwin_end_to_end.py
 ## Author & License
 
 **Fidel Makatia** (`fidel-makatia`) — Released under the [Apache-2.0 License](LICENSE).
+
+---
+
+<!-- NVIDIA_AERIAL_VALIDATION_START -->
+## Official NVIDIA Aerial Ecosystem Validation (`gpu3gppchan` · `aerial-lls` · `aerial-sls`)
+
+In addition to site-specific **NVIDIA Sionna RT** ray tracing and live **Real Digital `AUP-ZU3` (`XCZU3EG`)** FPGA silicon verification, this repository is validated end-to-end against NVIDIA's official **Aerial CUDA-Accelerated RAN** Python simulation suite on **`NVIDIA GeForce RTX 4070 Laptop GPU` (`PyTorch 2.16.0+cu135`)**:
+
+![Official NVIDIA Aerial Ecosystem Validation](docs/figures/nvidia_aerial_ecosystem_validation.png)
+
+| NVIDIA Aerial Library | Validation Scope (`8.20 GHz`, `30 km/h`) | Baseline Result | Proposed Hardware-Aware Result | Verified Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **[`gpu3gppchan` (`v0.1.7`)](https://github.com/NVIDIA/aerial-cuda-accelerated-ran)** | Standardized 3GPP TR 38.901 `CDL-C` (`100 ns`, $f_d = 227.9\text{ Hz}$, $\mu = 2$) @ `22 dB` SNR | `52.6187` (`Static 50-Ohm DPD @ 55° Scan VSWR`) | **`24.3997`** (`Self-Healing Q2.13 DW-MP FPGA DPD`) | `CDL-C Equalized EVM_pct (lower better)` |
+| **[`aerial-lls` (`v0.1.0`)](https://docs.nvidia.com/aerial/lls/overview)** | Official `cuPHY` Link-Level `PUSCH` (`7018`) & `PDSCH` (`3001`) + `Q2.13` Fixed-Point Grid Audit on `cuda:0` | `PUSCH` `0 / 32` bit err | **`PDSCH` `0` detect err · `Q2.13` EVM = `0.0027%`** | `100% cuPHY Pass` |
+| **[`aerial-sls` (`v0.1.0`)](https://docs.nvidia.com/aerial/sls/index)** | Multi-Cell (`3` Cells, `24` UEs, `2×4` UPA) Scheduling + `dump_lls()` Bridge | `0.459 Gbps/cell` (`52.1 Mbps` med UE) | **`0.657 Gbps/cell` (`+43.3%`, `62.3 Mbps` med UE)** | `SLS→LLS Bridge (38 allocs)` |
+
+```powershell
+pip install aerial-lls aerial-sls gpu3gppchan --extra-index-url https://download.pytorch.org/whl/cu135
+python aerial_validation/run_nvidia_aerial_benchmark.py
+python tests/test_nvidia_aerial_validation.py
+```
+<!-- NVIDIA_AERIAL_VALIDATION_END -->

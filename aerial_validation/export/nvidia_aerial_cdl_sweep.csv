@@ -1,0 +1,6 @@
+snr_db,metric,baseline_value,proposed_fpga_value
+10.0,CDL-C Equalized EVM_pct (lower better),96.9733,85.0727
+14.0,CDL-C Equalized EVM_pct (lower better),75.0168,58.485
+18.0,CDL-C Equalized EVM_pct (lower better),62.0623,41.625
+22.0,CDL-C Equalized EVM_pct (lower better),52.6187,24.3997
+26.0,CDL-C Equalized EVM_pct (lower better),47.5336,13.3271
